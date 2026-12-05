@@ -1,9 +1,0 @@
-There is a project for which you need to generate JUNIT test cases. 
-Use Attached README.MD File to understand about the project structure and  APIs that need to be tested. 
-
-Testing Requirements: 
-1. Put test cases in a folder whose name is <LLM NAME>
-2. Cover normal execution scenarios, boundary conditions, invalid inputs, and exceptional scenarios.
-3. Generate appropriate unit test cases using JUnit.
-4. Include tests for important business rules and interactions between modules.
-5. Ensure that the test cases are independent and repeatable.
