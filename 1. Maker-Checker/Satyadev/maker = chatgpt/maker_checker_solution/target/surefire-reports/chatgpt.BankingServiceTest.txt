@@ -1,0 +1,13 @@
+-------------------------------------------------------------------------------
+Test set: chatgpt.BankingServiceTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.117 s <<< FAILURE! -- in chatgpt.BankingServiceTest
+chatgpt.BankingServiceTest.dailyWithdrawalLimitIsEnforced -- Time elapsed: 0.006 s <<< ERROR!
+java.lang.IllegalStateException: Minimum balance of ₹500 must be maintained
+	at com.example.banking.model.BankAccount.withdraw(BankAccount.java:42)
+	at com.example.banking.service.BankingService.withdraw(BankingService.java:31)
+	at chatgpt.BankingServiceTest.dailyWithdrawalLimitIsEnforced(BankingServiceTest.java:36)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

@@ -1,0 +1,46 @@
+# Task: Generate JUnit Test Cases for the Given Project
+
+You are required to analyze the given software project and generate a comprehensive set of JUnit test cases for its implementation.
+
+Use the attached **README.md** file as the primary reference to understand the project. In particular, analyze the project structure, modules, classes, APIs, functional requirements, and business rules described in the document.
+
+Based on your analysis, generate appropriate JUnit test cases to validate the correctness and reliability of the project. Make it a downloadable zip file.
+
+## Testing Requirements
+
+1. **Test Case Location**
+   - Create a separate folder named `<LLM_NAME>` to store all generated test cases.
+   - `<LLM_NAME>` should be replaced with the lower case name of the LLM generating the test cases (e.g., `ChatGPT`, `Claude`, or `Gemini`).
+   - Maintain the existing project structure and ensure that the generated test files are organized appropriately within this folder.
+
+2. **Test Coverage**
+   Generate test cases covering the following scenarios:
+   - **Normal Execution:** Verify that the application behaves as expected with valid inputs under normal operating conditions.
+   - **Boundary Conditions:** Test minimum, maximum, empty, and other boundary-value inputs wherever applicable.
+   - **Invalid Inputs:** Verify that the application handles incorrect, unexpected, or unsupported inputs appropriately.
+   - **Exceptional Scenarios:** Test exception handling, error conditions, and failure scenarios.
+
+3. **JUnit Implementation**
+   - Generate appropriate unit test cases using the JUnit framework.
+   - Follow JUnit best practices and use suitable assertions and testing annotations.
+   - Use parameterized tests wherever they improve test coverage and readability.
+   - Ensure that test cases are clearly named and adequately documented.
+
+4. **Business Logic and Module Interactions**
+   - Validate all important business rules and functional requirements described in the README.md file.
+   - Include tests for interactions between different modules or components wherever applicable.
+   - Use mocking frameworks such as Mockito when necessary to isolate the unit under test from external dependencies.
+
+5. **Test Independence and Repeatability**
+   - Ensure that each test case is independent and can execute without relying on the execution order of other test cases.
+   - Ensure that test cases produce consistent and repeatable results.
+   - Avoid dependencies on external systems, shared mutable state, or environment-specific configurations unless explicitly required.
+
+## Expected Outcome
+
+- Generate a comprehensive and logically organized set of JUnit test cases.
+- Store all generated test files in the designated `<LLM_NAME>` folder.
+- Ensure that the test cases are readable, maintainable, and aligned with the project's actual implementation and documented requirements.
+- Ensure that the generated test cases can be executed using the project's existing build and test configuration.
+
+**Important:** Before generating test cases, carefully analyze the README.md file and the available source code. Do not assume functionality, APIs, method signatures, or business rules that are not supported by the project documentation or implementation. If any required information is missing or ambiguous, explicitly identify it rather than inventing assumptions.

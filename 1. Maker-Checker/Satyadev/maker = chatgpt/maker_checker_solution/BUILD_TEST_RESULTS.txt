@@ -1,0 +1,4 @@
+Build status: NOT RUN
+Tests: {'total': 0, 'passed': 0, 'failed': 0, 'skipped': 0}
+
+Maven executable was not available in the runtime; build/tests not executed.
