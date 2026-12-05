@@ -1,12 +1,2 @@
 Google Drive Link: https://drive.google.com/drive/folders/1I-pQzqS-GXLQ46KCSQTCFEEuSR1Aau9-
-======
-PROMPT for Code Generation
-======
-For the following problem generate code in a Java and add those code files to a project that can be opened and buildable in Intelli J IDEA (Community Edition). Make sure code is modularised using packages and different code files so that code is easily readable and understandable. Use good names for class/Interface, method and variable based on what they are used for and those names make sense in the context in which they are used. Make sure code is as robust as possible by using exception handling mechanism and other error checks.Once the code and the project are generated put it in a downlodable zip with name "maker_checker.zip".  I also need following details:
-1. Time taken for you to geenerate the code
-2. Number of lines of code that is generated
-3. Which part of the code generation process took more time for you
-
-======
-PROMPT for Test Case Generation
-======
+Git Repository Link: https://github.com/SSatyadevB/IIIT-Research.git
