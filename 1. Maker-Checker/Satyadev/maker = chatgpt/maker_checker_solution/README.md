@@ -2,19 +2,15 @@
 
 A small Java 17 banking application implementing the requirements stated in the supplied problem: deposits, withdrawals, transfers, a ₹500 minimum balance, a ₹10,000 daily withdrawal limit, 4% annual savings interest, and frozen accounts.
 
-## Scope note
-The supplied problem statement does not define maker-checker roles, approval states, or approval rules. Therefore, this project implements the stated banking rules and does not invent an approval workflow.
-
 ## Prerequisites
 - JDK 17 or later
 - Apache Maven 3.8+
 - IntelliJ IDEA Community Edition
 
 ## Project structure
-- `src/main/java/com/example/banking/model` — account types and shared account rules
-- `src/main/java/com/example/banking/service` — banking operations
-- `src/main/java/com/example/banking/app` — runnable demonstration
-- `src/test/java/claude` — JUnit tests (the test package/folder defaults to `claude`)
+- `src/main/java/vnrvjiet/research/maker/chatgpt/banking/model` — Models
+- `src/main/java/vnrvjiet/research/maker/chatgpt/banking/service` — Service
+- `src/main/java/vnrvjiet/research/maker/chatgpt/banking/app` — App
 
 ## Import and build in IntelliJ
 1. Extract the ZIP archive.
